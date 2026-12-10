@@ -14,6 +14,7 @@
 - NFC: **Save emulation sessions as Proxmark3 `.trace` files** (NFC > Debug > Emulation Trace, while Debug is on) (by @mishamyte | PR #1266 | Closes #1265)
 - NFC: **Fix card emulation not being heard by some readers on some Flippers: softer load modulation** (by @mishamyte | PR #1272 | Fixes #1270)
 - NFC: **Fix FeliCa emulation leaving the NFC chip on factory defaults until reboot** (by @mishamyte | PR #1272 | Fixes #1271)
+- RFID: **Read Continental Access / NAPCO CardAccess C10202 36-bit badges, and add them by facility code and card number** - a 36-bit HIDProx card whose parity checks out shows `C10202: FC x Card y` on the read and saved-card screens, and Add Manually lists `Continental C10202` after the HID formats (S10401 is listed there as `AMAG S10401`, its maker, rather than HID). The layout is the format definition exported from a live CardAccess 4000 system, confirmed against ten factory badges (by @matthewb-worthe)
 ## Other changes
 - None yet.
 <br><br>
